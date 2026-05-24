@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marketing Digital Para Iniciantes</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  color:white;
+  background:url("https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1600&q=80")
+  no-repeat center/cover;
+  min-height:100dvh;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  padding:0;
+  text-align:center;
+}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.8);
+  z-index:1;
+}
+
+.container{
+  position:relative;
+  z-index:2;
+  width:100%;
+  max-width:100%;
+  min-height:100dvh;
+  padding:28px 20px 50px;
+  background:rgba(0,0,0,.5);
+  backdrop-filter:blur(4px);
+}
+
+/* PARTE DE CIMA - AUMENTADO MUITO */
+.badge{
+  background:#ff2e2e;
+  display:inline-block;
+  padding:10px 22px;
+  border-radius:30px;
+  font-size:20px; /* MUITO MAIOR */
+  font-weight:bold;
+  margin-bottom:20px;
+}
+
+h1{
+  font-size:44px; /* MUITO MAIOR */
+  line-height:1.15;
+  margin:0 0 18px;
+  font-weight:900;
+  text-shadow:2px 2px 8px rgba(0,0,0,.8);
+}
+
+p{
+  font-size:24px; /* MUITO MAIOR */
+  line-height:1.5;
+  opacity:1;
+  margin:0 0 22px;
+  font-weight:600;
+}
+
+.countdown{
+  background:rgba(255,0,0,.3);
+  border:3px solid #ff0000;
+  padding:18px;
+  border-radius:16px;
+  margin:24px 0;
+  font-size:28px; /* MUITO MAIOR */
+  font-weight:900;
+  text-shadow:1px 1px 4px rgba(0,0,0,.8);
+}
+
+.price{
+  font-size:68px; /* MUITO MAIOR */
+  color:#00ff66;
+  margin:12px 0;
+  font-weight:900;
+  text-shadow:0 0 15px rgba(0,255,102,.6);
+}
+
+.guarantee{
+  font-size:20px; /* MAIOR */
+  line-height:1.7;
+  opacity:1;
+  margin-bottom:28px;
+  font-weight:600;
+}
+
+button{
+  width:100%;
+  padding:24px; /* MAIOR */
+  font-size:26px; /* MUITO MAIOR */
+  background:#00ff66;
+  color:black;
+  border:none;
+  border-radius:18px;
+  cursor:pointer;
+  font-weight:900;
+  animation:pulse 1.5s infinite;
+  margin-bottom:32px;
+  box-shadow:0 8px 30px rgba(0,255,102,.5);
+}
+
+/* PARTE DE BAIXO - AUMENTADO MUITO */
+.section{
+  background:rgba(255,255,255,.1);
+  border:2px solid rgba(255,255,255,.2);
+  border-radius:22px;
+  padding:24px;
+  margin:22px 0;
+  text-align:left;
+}
+
+.section h3{
+  font-size:30px; /* MUITO MAIOR */
+  margin:0 0 20px;
+  color:#00ff66;
+  text-align:center;
+  font-weight:900;
+  text-shadow:1px 1px 6px rgba(0,0,0,.8);
+}
+
+.benefits{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+
+.benefits li{
+  font-size:22px; /* MUITO MAIOR */
+  line-height:1.7;
+  margin:18px 0;
+  padding-left:38px;
+  position:relative;
+  font-weight:600;
+}
+
+.benefits li:before{
+  content:"✅";
+  position:absolute;
+  left:0;
+  font-size:24px;
+}
+
+.testimonial{
+  background:rgba(255,255,255,.08);
+  border-left:5px solid #00ff66;
+  padding:18px;
+  margin:16px 0;
+  border-radius:14px;
+  font-size:21px; /* MUITO MAIOR */
+  line-height:1.7;
+  font-style:italic;
+  font-weight:600;
+}
+
+.faq-item{
+  margin:20px 0;
+  border-bottom:2px solid rgba(255,255,255,.15);
+  padding-bottom:16px;
+}
+
+.faq-item strong{
+  font-size:24px; /* MUITO MAIOR */
+  display:block;
+  margin-bottom:10px;
+  color:#fff;
+}
+
+.faq-item p{
+  font-size:21px; /* MUITO MAIOR */
+  margin-top:0;
+  opacity:1;
+  line-height:1.6;
+  font-weight:500;
+}
+
+.popup{
+  position:fixed;
+  bottom:15px;
+  left:15px;
+  right:15px;
+  background:#111;
+  border:3px solid #00ff66;
+  padding:18px;
+  border-radius:16px;
+  font-size:19px; /* MAIOR */
+  z-index:999;
+  display:none;
+  max-width:350px;
+  font-weight:bold;
+}
+
+@keyframes pulse{
+ 0%{transform:scale(1);}
+ 50%{transform:scale(1.04);}
+ 100%{transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+  <div class="badge">🔥 OFERTA LIMITADA</div>
+
+  <h1>Marketing Digital Para Iniciantes</h1>
+
+  <p>Aprenda do zero e comece a criar renda online com estratégias simples.</p>
+
+  <div class="countdown">
+    ⏳ Oferta termina em: <span id="timer">15:00</span>
+  </div>
+
+  <div class="price">258 MZN</div>
+  <div class="guarantee">✅ Acesso imediato | ✅ Suporte no WhatsApp | ✅ Garantia 7 dias</div>
+
+  <button id="btnPagar">
+    🚀 QUERO COMEÇAR AGORA
+  </button>
+
+  <div class="section">
+    <h3>O que você vai aprender</h3>
+    <ul class="benefits">
+      <li>Criar sua primeira página de vendas em 1 hora</li>
+      <li>Atrair clientes no WhatsApp e Facebook sem gastar</li>
+      <li>Vender qualquer produto físico ou digital</li>
+      <li>Usar o celular para trabalhar de qualquer lugar</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h3>O que dizem os alunos</h3>
+    <div class="testimonial">
+      "Em 3 dias já fiz minha primeira venda de 500 MZN. Simples e direto." - João M.
+    </div>
+    <div class="testimonial">
+      "Nunca pensei que conseguiria vender online. O curso abriu minha mente." - Ana C.
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>Perguntas Rápidas</h3>
+    <div class="faq">
+      <div class="faq-item">
+        <strong>Preciso saber informática?</strong>
+        <p>Não. O curso é do zero, só precisa de celular e internet.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Quando recebo o acesso?</strong>
+        <p>Na hora. Após o pagamento o link chega no teu WhatsApp.</p>
+      </div>
+      <div class="faq-item">
+        <strong>E se eu não gostar?</strong>
